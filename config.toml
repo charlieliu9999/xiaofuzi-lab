@@ -27,6 +27,11 @@ url = "/posts/"
 weight = 1
 
 [[menu.main]]
+name = "学习"
+url = "/learning/"
+weight = 4
+
+[[menu.main]]
 name = "关于"
 url = "/about/"
 weight = 2
